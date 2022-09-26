@@ -1,10 +1,10 @@
-Styling Choices:
-# Font Family: Helvetica,Arial,sans-serif
-  * Buttons
-       * Font Color: rgba(255,255,255,1);
-       * Background Color: rgba(224,7,7,1);
-  * Login/Sign Up Form
-       * Background Color: white
+# Styling Choices:
+  Font Family: Helvetica,Arial,sans-serif
+   * Buttons
+        * Font Color: rgba(255,255,255,1);
+        * Background Color: rgba(224,7,7,1);
+   * Login/Sign Up Form
+        * Background Color: white
 
 
 # Log in 

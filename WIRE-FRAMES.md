@@ -1,5 +1,5 @@
 # Styling Choices:
-  Font Family: Helvetica,Arial,sans-serif
+  Font Family: Helvetica, Arial, sans-serif
    * Buttons
         * Font Color: rgba(255,255,255,1);
         * Background Color: rgba(224,7,7,1);

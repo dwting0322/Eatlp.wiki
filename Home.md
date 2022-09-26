@@ -1,6 +1,6 @@
 Welcome to the Yelp-final-project wiki!
 
-**My Project: Yelp-final-project**
+**My Project: Eatlp**
 
 **Clone: Yelp**
 

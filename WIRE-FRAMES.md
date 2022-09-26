@@ -1,3 +1,12 @@
+Styling Choices:
+# Font Family: Helvetica,Arial,sans-serif
+  * Buttons
+       * Font Color: rgba(255,255,255,1);
+       * Background Color: rgba(224,7,7,1);
+  * Login/Sign Up Form
+       * Background Color: white
+
+
 # Log in 
 
 ![image](https://user-images.githubusercontent.com/101853690/192393545-5f283871-029f-44a7-94fb-a185454ebadb.png)

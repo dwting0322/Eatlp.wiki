@@ -1,3 +1,4 @@
+```
 Table Users {
   id interger [pk]
   first_name varchar
@@ -67,3 +68,4 @@ Ref: "Users"."id" < "Images"."user_id"
 Ref: "Businesses"."id" < "Images"."business_id"
 
 Ref: "Comments"."id" < "Images"."comment_id"
+```

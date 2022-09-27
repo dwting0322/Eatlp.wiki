@@ -12,7 +12,7 @@
 * Logged in users can *update* a business they own.
 * Logged in users can *delete* a business they own. 
 
-# Feature 2: review
+# Feature 2: Review
 ### Expected experience for a user when interacting with review:
 * Logged in users can *create* a review on any business.
 * Users can *read* comments from other users.

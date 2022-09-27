@@ -35,3 +35,11 @@
 ### Expected experience for a user when interacting with likes:
 * Logged in users can like businesses.
 * Logged in users can change their minds and unlike businesses.
+
+## Search Bar
+* Be able to search for businesses location by their name or address
+* Filter the result with distance range and also rating on the search results page
+
+## Google Maps
+The map displays the locations that fit the search results.
+When users click on a "Get Directions" button, they will be taken to a page with a Google map where they can input their starting point.

@@ -105,7 +105,7 @@ User can edit the owned Review on a Business.
 * Require Authentication: True
 * Request
   * Method: PUT
-  * URL: /api/businesses/:business_id/reviews
+  * URL: /api/reviews/:review_id
   
 
 ## Delete a Review

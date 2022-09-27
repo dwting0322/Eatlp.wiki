@@ -29,6 +29,7 @@ Table Businesses {
   name varchar
   description varchar
   price decimal
+  preview_img varchar
   created_at datetime
   updated_at datetime
 }

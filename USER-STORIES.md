@@ -49,8 +49,8 @@ Logged in users can read comments posted by themselves and other users.
 
 
 # Likes 
-Logged in users, including the Demo user, can like businesses by clicking on a like icon. Users can click the same icon to effectively ‘unlike’ the post, removing the like. Users can only unlike posts of their own likes. All businesses will show a tally of their likes. This tally will increment by one when a user likes a post; it will decrement by one when the same user decides to unlike a post. 
-Users can only like a post one time.
+Logged in users, including the Demo user, can like businesses by clicking on a like icon. Users can click the same icon to effectively ‘unlike’ the business, removing the like. Users can only unlike business of their own likes. All businesses will show a tally of their likes. This tally will increment by one when a user likes a business; it will decrement by one when the same user decides to unlike a business. 
+Users can only like a business one time.
 
 ### Acceptance Criteria:
 * Likes will only be functional when a user is logged in.

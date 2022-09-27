@@ -27,7 +27,7 @@ Table Businesses {
   lng decimal
   name varchar
   description varchar
-  price decimal
+  price_range varchar
   preview_img varchar
   created_at datetime
   updated_at datetime

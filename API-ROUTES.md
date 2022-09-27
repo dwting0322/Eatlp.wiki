@@ -78,44 +78,44 @@ User can delete owned Business.
   * URL: /api/businesses/:business_id
   
 
-## Get all Comments by a Business's id
+## Get all review by a Business's id
 
-User can view the business's comments
+User can view the business's reviews
 
 * Require Authentication: False
 * Request
   * Method: GET
-  * URL: /api/businesses/:business_id/comments
+  * URL: /api/businesses/:business_id/reviews
 
 
-## Create a Comment for a Business based on the Business's id
+## Create a review for a Business based on the Business's id
 
-Logged in user can comment on a Business
+Logged in user can review on a Business
 
 * Require Authentication: True
 * Request
   * Method: POST
-  * URL: /api/businesses/:business_id/comments
+  * URL: /api/businesses/:business_id/reviews
   
 
-## Edit a Comment
+## Edit a Review
 
-User can edit the owned Comment on a Business.
+User can edit the owned Review on a Business.
 
 * Require Authentication: True
 * Request
   * Method: PUT
-  * URL: /api/businesses/:business_id/comments/:comment_id
+  * URL: /api/businesses/:business_id/reviews/:review_id
   
 
-## Delete a Comment
+## Delete a Review
 
-Logged in user can delete the owned Comment on a Business.
+Logged in user can delete the owned Review on a Business.
 
 * Require Authentication: True
 * Request
   * Method: DELETE
-  * URL: /api/businesses/:business_id/comments/:comment_id
+  * URL: /api/businesses/:business_id/reviews/:review_id
   
 
 

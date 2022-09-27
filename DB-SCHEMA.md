@@ -1,5 +1,6 @@
 
-![111](https://user-images.githubusercontent.com/101853690/192429313-0f1d5b54-8942-4990-886c-3038fb21f336.png)
+![111](https://user-images.githubusercontent.com/101853690/192581087-877df082-f32a-4b0a-954c-a8397dc94612.png)
+
 
 
 ```
@@ -10,8 +11,6 @@ Table Users {
   email varchar [not null, unique]
   hashed_password varchar
   profile_img varchar
-  created_at datetime
-  updated_at datetime
 }
 
 Table Businesses {
@@ -33,11 +32,11 @@ Table Businesses {
   updated_at datetime
 }
 
-Table Comments {
+Table Reviews {
   id interger [pk] 
   user_id interger
   business_id interger
-  comment varchar
+  review varchar
   stars interger
   created_at datetime
   updated_at datetime
@@ -47,7 +46,7 @@ Table Images {
   id interger [pk] 
   url varchar
   user_id interger
-  comment_id interger 
+  review_id interger 
   business_id interger 
 }
   
@@ -64,13 +63,13 @@ Ref: "Businesses"."id" < "likes"."business_id"
 
 Ref: "Users"."id" < "likes"."user_id"
 
-Ref: "Users"."id" < "Comments"."user_id"
+Ref: "Users"."id" < "Reviews"."user_id"
 
-Ref: "Businesses"."id" < "Comments"."business_id"
+Ref: "Businesses"."id" < "Reviews"."business_id"
 
 Ref: "Users"."id" < "Images"."user_id"
 
 Ref: "Businesses"."id" < "Images"."business_id"
 
-Ref: "Comments"."id" < "Images"."comment_id"
+Ref: "Reviews"."id" < "Images"."review_id"
 ```

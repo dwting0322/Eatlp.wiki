@@ -55,4 +55,4 @@ Users can only like a post one time.
 ### Acceptance Criteria:
 * Likes will only be functional when a user is logged in.
 * Business will maintain a dynamic tally of their likes.
-* A user cannot like a post more than once.
+* A user cannot like a business more than once.

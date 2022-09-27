@@ -6,7 +6,7 @@
 * While logged in, users can expect to create businesses and leave comments.
 
 # Feature 1: Business 
-### Expected experience for a user when viewing images and posts: 
+### Expected experience for a user when viewing business: 
 * Logged in users can *create* a business
 * Users can *read* a business, or all businesses of a user
 * Logged in users can *update* a business they own.
@@ -19,7 +19,19 @@
 * Logged in users can *update* comments they own.
 * Logged in users can *delete* comments they own.
 
-# Feature 3: Likes
+# Production README
+* Brief explanation of what the app is and does.
+* How to start development environment
+* Technologies used
+* Link to live site
+* Link to Wiki docs
+
+# Bonus Features
+## AWS Implementation
+* When submitting a comment or business, logged in users can upload image files of approved file extensions.
+
+# Future Features
+## Likes
 ### Expected experience for a user when interacting with likes:
 * Logged in users can like businesses.
 * Logged in users can change their minds and unlike businesses.
